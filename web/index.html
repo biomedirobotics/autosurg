@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoSurg 2026@MRC-Hamlyn Workshop</title>
+  <meta name="description"
+    content="AutoSurg: International Challenge on Surgical Autonomy in Real-world Settings — 23 June, London, MRC-Hamlyn Workshop 2026.">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Fixed Top Navigation Bar -->
+  <header class="gs-header" id="site-header">
+    <a class="gs-brand" href="#top">AutoSurg 2026@MRC-Hamlyn Workshop</a>
+    <div class="gs-nav-right">
+      <div class="gs-nav-dropdown" id="nav-dropdown">
+        <button type="button" class="gs-nav-trigger" id="nav-trigger" aria-expanded="false" aria-haspopup="true">
+          <span>Navigation</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z" />
+          </svg>
+        </button>
+        <div class="gs-dropdown-menu" role="menu">
+          <a href="#vision" role="menuitem">Vision</a>
+          <a href="#challenge-tasks" role="menuitem">Challenge Tasks</a>
+          <a href="#integration-platform" role="menuitem">Integration Platform</a>
+          <a href="#important-timeline" role="menuitem">Important Timeline</a>
+          <a href="#evaluation-criteria" role="menuitem">Evaluation Criteria</a>
+          <a href="#organizers" role="menuitem">Organizers</a>
+        </div>
+      </div>
+      <button type="button" class="gs-search-btn" aria-label="Scroll to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Section 1: Hero -->
+    <section class="gs-hero">
+      <div class="gs-inner">
+        <h1 class="gs-hero-title">AutoSurg: International Challenge on Surgical Autonomy in Real-world Settings</h1>
+        <p class="gs-hero-sub">23 June, London</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Vision (#f2f2f2) -->
+    <section class="gs-section gs-gray gs-vision-section" id="vision">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-12">
+            <div class="gs-text-pad">
+              <h2 class="gs-heading-dark">Vision</h2>
+              <p class="gs-vision-p">
+                As part of the <a
+                  href="https://www.hamlynsymposium.org/events/mrc-hamlyn-workshop-hands-on-translational-surgical-robotics/"
+                  target="_blank" rel="noopener">MRC-Hamlyn Workshop 2026</a>, we invite global innovators to push the
+                boundaries of surgical autonomy. While robotic-assisted surgery has transformed minimally invasive
+                procedures, the next frontier lies in task automation, empowering robots to perform repetitive or
+                delicate sub-tasks with superhuman consistency and safety.
+              </p>
+              <p class="gs-vision-p">
+                This challenge seeks to benchmark the latest advancements in data-driven control, computer vision, and
+                soft-tissue manipulation, fostering collaboration between engineers and clinicians to accelerate the
+                translation of autonomous capabilities into clinical reality.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Challenge Tasks Heading (#ffffff) -->
+    <section class="gs-section gs-tasks-header" id="challenge-tasks">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-12">
+            <div class="gs-text-pad">
+              <h2 class="gs-heading-dark">Challenge Tasks:</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Task 1 (#ffffff, 3-col video left + 8-col text right) -->
+    <section class="gs-section gs-task-section" id="task-1">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-2-3">
+            <div class="gs-video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/KUtUOpky57M"
+                title="Task 1: Safe Needle Picking Demo" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+          <div class="gs-cell col-5-8">
+            <div class="gs-text-pad gs-task-body">
+              <h3 class="gs-heading-teal">Task 1: Safe Needle Picking</h3>
+              <p class="gs-task-lead"><strong>Goal:</strong> grasp the needle and move it to a target position while
+                avoiding collision with obstacles.</p>
+              <p><strong>Variation Parameters:</strong></p>
+              <ul>
+                <li><strong>Needle Size:</strong> 2 different sizes (diameter &gt; 1.0 mm and diameter &lt; 0.5 mm)</li>
+                <li><strong>Needle Pose:</strong> 2 different poses (upright on a flat surface and recessed, partially
+                  embedded up to 2 mm in tissue)</li>
+                <li><strong>Obstacle Configuration:</strong> 2 different configurations (simple: 2 obstacles with &gt;10
+                  mm clearance, and complex: 6 obstacles with &lt;5 mm clearance)</li>
+                <li><strong>Light Intensity:</strong> 2 different levels (bright: normal endoscopic illumination, and
+                  low: endoscopic light source turned off)</li>
+              </ul>
+              <p class="gs-criteria-intro"><strong>Success Criteria:</strong></p>
+              <p class="gs-criteria-intro">An attempt is successful if:</p>
+              <ol>
+                <li>The needle is grasped and transported to the target zone without dropping;</li>
+                <li>The needle centre is within 5 mm of the target zone centre;</li>
+                <li>The needle remains stable in the target zone for at least 2 continuous seconds;</li>
+                <li>Zero contact with any obstacle occurs throughout the attempt.</li>
+              </ol>
+              <p class="gs-fail-note">Any obstacle contact or human intervention constitutes a failed attempt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Task 2 (#ffffff, 3-col video left + 8-col text right) -->
+    <section class="gs-section gs-task-section" id="task-2">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-2-3">
+            <div class="gs-video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/FOb9jlFiLzs"
+                title="Task 2: Knot-tying Demo" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+          <div class="gs-cell col-5-8">
+            <div class="gs-text-pad gs-task-body">
+              <h3 class="gs-heading-teal">Task 2: Knot-tying</h3>
+              <p class="gs-task-lead"><strong>Goal:</strong> control bi-manual arms to grasp suture and tie a knot to
+                close a tissue wound .</p>
+              <p><strong>Variation Parameters:</strong></p>
+              <ul>
+                <li><strong>Tissue Geometry:</strong> 2 different geometries (flat: planar surface and curved: convex
+                  surface)</li>
+                <li><strong>Suture Thickness:</strong> 2 different thicknesses (thick (e.g. 2-0 gauge ~0.3 mm) and fine
+                  (e.g. 4-0 gauge ~0.15 mm))</li>
+                <li><strong>Wound Orientation:</strong> 2 different orientations (vertical: aligned with the camera's
+                  vertical axis and inclined: rotated at angle of 30 or 45 degrees)</li>
+              </ul>
+              <p class="gs-criteria-intro"><strong>Success Criteria:</strong></p>
+              <p class="gs-criteria-intro">An attempt is successful if:</p>
+              <ol>
+                <li>Both arms grasp the suture ends;</li>
+                <li>A minimum of two throws are completed;</li>
+                <li>The tissue model is not torn, with wound edges approximated to within a 2 mm gap.</li>
+              </ol>
+              <p class="gs-fail-note">Tissue tearing, suture breakage due to excessive robot force, or human
+                intervention constitutes a failed attempt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Task 3 (#ffffff, 3-col video left + 8-col text right) -->
+    <section class="gs-section gs-task-section" id="task-3">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-2-3">
+            <div class="gs-video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/Zbhm3I2J--4"
+                title="Task 3: Blood Vessel Clipping Demo" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+          <div class="gs-cell col-5-8">
+            <div class="gs-text-pad gs-task-body">
+              <h3 class="gs-heading-teal">Task 3: Blood Vessel Clipping</h3>
+              <p class="gs-task-lead"><strong>Goal:</strong> drive the clip applier to approach the blood vessel and
+                apply the clip on the vessel at millimeter level.</p>
+              <p><strong>Variation Parameters:</strong></p>
+              <ul>
+                <li><strong>Vessel Type:</strong> 2 different types (cystic duct and cystic artery, implicitly
+                  distinguishing vessel thickness)</li>
+                <li><strong>Clipping Position:</strong> 3 different positions (first, second, and third clip on the same
+                  vessel)</li>
+                <li><strong>Angular Orientation:</strong> 2 different angular orientations of the vessel</li>
+                <li><strong>Light Intensity:</strong> 2 different levels (bright: normal endoscopic illumination and
+                  low: endoscopic light source turned off)</li>
+              </ul>
+              <p class="gs-criteria-intro"><strong>Success Criteria:</strong></p>
+              <p class="gs-criteria-intro">An attempt is successful if:</p>
+              <ol>
+                <li>The clip is applied with the large hook side facing downward;</li>
+                <li>The structure is fully occluded with no visible lumen remaining;</li>
+                <li>The clip remains in place without dislodging when the structure is gently manipulated after
+                  application.</li>
+              </ol>
+              <p class="gs-fail-note">Incomplete occlusion, incorrect clip orientation, clip dislodgement, vessel
+                perforation, or human intervention constitutes a failed attempt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Teleoperation Footnote (#ffffff) -->
+    <section class="gs-section gs-footnote-section">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-2-10">
+            <div class="gs-text-pad">
+              <p class="gs-footnote-text">* The tasks shown in the demo videos are all performed through teleoperation
+                rather than automation for reference</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Integration Platform (#f2f2f2, 6-col right-aligned left + 6-col Sentire image right) -->
+    <section class="gs-section gs-gray gs-platform-section" id="integration-platform">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <div class="gs-cell col-1-6">
+            <div class="gs-text-pad gs-platform-text">
+              <h2 class="gs-heading-teal">Integration Platform</h2>
+              <p class="gs-platform-lead">You are free to use any surgical robot platform.</p>
+              <p class="gs-platform-italic">We also provide the da Vinci Research Kit and Sentire® Surgical System
+                (Cornerstone Robotics) for testing and challenge <u>at MRC</u></p>
+              <p class="gs-platform-note"><strong>Note:</strong> Participants may also use general-purpose dual-arm
+                manipulators equipped with standard laparoscopic tools and external sensors are also allowed. But all
+                of these factors will be taken into consideration of the experts' evaluation.</p>
+            </div>
+          </div>
+          <div class="gs-cell col-7-6">
+            <img class="gs-platform-img" src="assets/sentire.png" alt="Sentire Surgical System (Cornerstone Robotics)">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Important Timeline (#ffffff, centered 8-col) -->
+    <section class="gs-section" id="important-timeline">
+      <div class="gs-inner">
+        <div class="gs-timeline-wrap">
+          <h2 class="gs-heading-teal-lg">Important Timeline</h2>
+
+          <ul class="gs-dates-list">
+            <li>
+              <div class="gs-date-row">
+                <span class="gs-date-label">Registration</span>
+                <span class="gs-date-val">
+                  <span class="gs-strike">31 Mar. 2026</span><br>
+                  <span class="gs-red">30 April 2026</span>
+                </span>
+              </div>
+            </li>
+            <li>
+              <div class="gs-date-row">
+                <span class="gs-date-label">Video submission deadline</span>
+                <span class="gs-date-val">
+                  <span class="gs-strike">10 May 2026</span><br>
+                  <span class="gs-red">22 May 2026</span>
+                </span>
+              </div>
+            </li>
+            <li>
+              <div class="gs-date-row">
+                <span class="gs-date-label">Real-time Broadcast at MRC-Hamlyn Workshop</span>
+                <span class="gs-date-val">23 Jun. 2026</span>
+              </div>
+            </li>
+            <li>
+              <div class="gs-date-row">
+                <span class="gs-date-label">Award Announcement</span>
+                <span class="gs-date-val">TBA 2026</span>
+              </div>
+            </li>
+          </ul>
+
+          <h3 class="gs-process-heading">Detailed Participation &amp; Submission Process:</h3>
+          <ul class="gs-phases-list">
+            <li>
+              <strong>Phase 1: Registration (Deadline: <span class="gs-strike">March 31st</span> <span
+                  class="gs-red">April 30th</span>)</strong> Fill out the <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLScQ8kABLcPIDk_ItcKCq_JOcF8P9xh94qezZJyWHix01r3azg/viewform"
+                target="_blank" rel="noopener">registration form</a>, confirming your intent to participate and
+              selecting your desired track(s).
+            </li>
+            <li>
+              <strong>Phase 2: Development &amp; Submission (Deadline: <span class="gs-strike">May 10th</span> <span
+                  class="gs-red">22 May 2026</span>)</strong> Participating teams will develop and test their
+              algorithms on their local platforms and submit their final results online.
+              <ol>
+                <li><strong>Video Demo:</strong> Submit one video per task to demonstrate the robot executing the task
+                  autonomously (MP4 preferred, maximum 2 minutes, multi-angle footage is recommended).</li>
+                <li><strong>Technical Report:</strong> A brief document explaining the hardware platform used, the
+                  vision/control algorithm framework, system setup, and your approach to achieving autonomy.</li>
+              </ol>
+              <p class="gs-email-line">For submissions, please email: <a
+                  href="mailto:autosurgchallenge2026@gmail.com">autosurgchallenge2026@gmail.com</a></p>
+            </li>
+            <li>
+              <strong>Phase 3: Preliminary Evaluation &amp; Finalist Selection (Late May)</strong> The organizing
+              committee's expert panel will comprehensively evaluate all submitted videos and reports to select the top
+              finalist teams who will advance to the live demonstration stage.
+            </li>
+            <li>
+              <strong>Phase 4: Global Real-time Broadcast (June 23rd)</strong> The selected finalist teams will be
+              invited to conduct a <strong>Real-time Broadcast</strong> of their algorithms running live to global peers
+              at the MRC-Hamlyn Workshop in London, sharing their technological breakthroughs.
+            </li>
+            <li>
+              <strong>Phase 5: Final Evaluation &amp; Champion Announcement</strong> Based on the comprehensive
+              performance during the live broadcast and the submitted materials. The expert panel will conduct the final
+              evaluation and announce <strong>ONE CHAMPION for EACH TASK</strong>.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Evaluation Criteria (#f2f2f2, centered 8-col) -->
+    <section class="gs-section gs-gray" id="evaluation-criteria">
+      <div class="gs-inner">
+        <div class="gs-timeline-wrap">
+          <h2 class="gs-heading-teal">Evaluation Criteria</h2>
+          <p class="gs-eval-intro">Expert panel will score submissions and live performances based on the rigorous
+            demands of real-world surgical scenarios, focusing on the following dimensions:</p>
+          <ul class="gs-eval-list">
+            <li><strong>Task Success Rate &amp; Completeness:</strong> The ability to stably and fully achieve the task
+              objectives (e.g., successful grasp, tight knot, accurate clipping position).</li>
+            <li><strong>Operational Safety:</strong> Obstacle avoidance performance and whether any accidental
+              collisions or damage occur to surrounding simulated tissues/environment (especially critical for Task 1).
+            </li>
+            <li><strong>Accuracy:</strong> Accuracy during action execution (e.g., the millimeter-level precision
+              required in Task 3).</li>
+            <li><strong>Efficiency:</strong> The time taken to autonomously complete the task while ensuring safety and
+              accuracy.</li>
+            <li><strong>System Robustness:</strong> The algorithm's adaptability to real-world environmental diversities
+              and noise.</li>
+            <li><strong>Clinical Applicability:</strong> The potential of the proposed method to be translated into
+              real-world clinical settings, considering factors like hardware setup, workflow integration, and realistic
+              assumptions.</li>
+            <li><strong>Autonomy Level:</strong> Evaluated based on the degree of task automation achieved, specifically
+              measuring how much (or how little) human intervention is required during the execution of the task.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11 & 12: Organizers (#ffffff, 4 equal columns) -->
+    <section class="gs-section gs-committee-heading-sec" id="organizers">
+      <div class="gs-inner">
+        <h2 class="gs-heading-teal gs-heading-centered">Organizers</h2>
+      </div>
+    </section>
+
+    <section class="gs-section gs-committee-grid-sec">
+      <div class="gs-inner">
+        <div class="gs-grid">
+          <article class="gs-cell col-1-3 gs-org-card">
+            <img class="gs-portrait-sq" src="assets/people/qi-dou.png" alt="Qi Dou">
+            <div class="gs-text-pad gs-org-meta">
+              <p class="gs-org-name">Qi Dou</p>
+              <p class="gs-org-line">Associate Professor</p>
+              <p class="gs-org-line">Department of Computer Science and Engineering</p>
+              <p class="gs-org-line">The Chinese University of Hong Kong</p>
+            </div>
+          </article>
+
+          <article class="gs-cell col-4-3 gs-org-card">
+            <img class="gs-portrait-sq" src="assets/people/xiangyu-chu.jpg" alt="Xiangyu Chu">
+            <div class="gs-text-pad gs-org-meta">
+              <p class="gs-org-name">Xiangyu Chu</p>
+              <p class="gs-org-line">Research Assistant Professor</p>
+              <p class="gs-org-line">Department of Mechanical and Automation Engineering</p>
+              <p class="gs-org-line">The Chinese University of Hong Kong</p>
+            </div>
+          </article>
+
+          <article class="gs-cell col-7-3 gs-org-card">
+            <img class="gs-portrait-sq" src="assets/people/jerry-wang.jpg" alt="Jerry Wang">
+            <div class="gs-text-pad gs-org-meta">
+              <p class="gs-org-name">Jerry Wang</p>
+              <p class="gs-org-line">CTO, COO &amp; Co-Founder</p>
+              <p class="gs-org-line">Cornerstone Robotics Limited</p>
+            </div>
+          </article>
+
+          <article class="gs-cell col-10-3 gs-org-card">
+            <img class="gs-portrait-sq" src="assets/people/hon-chi-yip.jpg" alt="Hon Chi Yip">
+            <div class="gs-text-pad gs-org-meta">
+              <p class="gs-org-name">Hon Chi Yip</p>
+              <p class="gs-org-line">Assistant Professor</p>
+              <p class="gs-org-line">Department of Surgery</p>
+              <p class="gs-org-line">The Chinese University of Hong Kong</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 13 & 14: Executive Committee (#ffffff, 2 aligned horizontal cards) -->
+    <section class="gs-section gs-committee-heading-sec" id="executive-committee">
+      <div class="gs-inner">
+        <h2 class="gs-heading-teal gs-heading-centered">Executive Committee</h2>
+      </div>
+    </section>
+
+    <section class="gs-section gs-committee-grid-sec">
+      <div class="gs-inner">
+        <div class="gs-committee-2col">
+          <article class="gs-horiz-card">
+            <img class="gs-portrait-sq" src="assets/people/yunxi-tang.jpg" alt="Yunxi Tang">
+            <div class="gs-horiz-meta">
+              <p class="gs-horiz-name">Yunxi Tang</p>
+              <p class="gs-horiz-line">PostDoctoral Fellow</p>
+              <p class="gs-horiz-line">Department of Mechanical and Automation Engineering</p>
+              <p class="gs-horiz-line">The Chinese University of Hong Kong</p>
+            </div>
+          </article>
+
+          <article class="gs-horiz-card">
+            <img class="gs-portrait-sq" src="assets/people/kejian-shi.jpg" alt="Kejian Shi">
+            <div class="gs-horiz-meta">
+              <p class="gs-horiz-name">Kejian Shi</p>
+              <p class="gs-horiz-line">PhD Candidate</p>
+              <p class="gs-horiz-line">Department of Computer Science and Engineering</p>
+              <p class="gs-horiz-line">The Chinese University of Hong Kong</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 15 & 16: Advisory Committee (#ffffff, 2 aligned horizontal cards) -->
+    <section class="gs-section gs-committee-heading-sec" id="advisory-committee">
+      <div class="gs-inner">
+        <h2 class="gs-heading-teal gs-heading-centered">Advisory Committee</h2>
+      </div>
+    </section>
+
+    <section class="gs-section gs-committee-grid-sec">
+      <div class="gs-inner">
+        <div class="gs-committee-2col">
+          <article class="gs-horiz-card">
+            <img class="gs-portrait-sq" src="assets/people/samuel-au.png" alt="Samuel Au">
+            <div class="gs-horiz-meta">
+              <p class="gs-horiz-name">Samuel Au</p>
+              <p class="gs-horiz-line">Co-Director of Multi-Scale Medical Robotics Center</p>
+              <p class="gs-horiz-line">Professor at Department of Mechanical and Automation Engineering, The Chinese
+                University of Hong Kong</p>
+            </div>
+          </article>
+
+          <article class="gs-horiz-card">
+            <img class="gs-portrait-sq" src="assets/people/philip-chiu.png" alt="Philip Chiu">
+            <div class="gs-horiz-meta">
+              <p class="gs-horiz-name">Philip Chiu</p>
+              <p class="gs-horiz-line">Co-Director of Multi-Scale Medical Robotics Center</p>
+              <p class="gs-horiz-line">Professor at Department of Surgery, The Chinese University of Hong Kong</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 17: Partner Logos Footer (vertically centered, edge-aligned) -->
+  <footer class="gs-logos-footer">
+    <div class="gs-inner">
+      <div class="gs-logos-row">
+        <img class="logo-cuhk" src="assets/logos/cuhk.png" alt="The Chinese University of Hong Kong">
+        <img class="logo-mrc" src="assets/logos/mrc.png" alt="Multi-Scale Medical Robotics Center">
+        <img class="logo-cornerstone" src="assets/logos/cornerstone.png" alt="Cornerstone Robotics">
+        <img class="logo-nvidia" src="assets/logos/nvidia.png" alt="NVIDIA">
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const header = document.getElementById("site-header");
+      const dropdown = document.getElementById("nav-dropdown");
+      const trigger = document.getElementById("nav-trigger");
+
+      const onScroll = () => {
+        if (!header) return;
+        header.classList.toggle("scrolled", window.scrollY > 40);
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      if (trigger && dropdown) {
+        trigger.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const open = dropdown.classList.toggle("open");
+          trigger.setAttribute("aria-expanded", String(open));
+        });
+        document.addEventListener("click", () => {
+          dropdown.classList.remove("open");
+          trigger.setAttribute("aria-expanded", "false");
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
