@@ -127,11 +127,14 @@ a:hover {
   position: absolute;
   right: 0;
   top: 100%;
-  min-width: 210px;
-  background: #ffffff;
-  border: 1px solid #e0e0e0;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
-  padding: 6px 0;
+  width: 240px;
+  background: #212121;
+  border: none;
+  border-radius: 2px;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14),
+    0 3px 1px -2px rgba(0, 0, 0, 0.12),
+    0 1px 5px 0 rgba(0, 0, 0, 0.2);
+  padding: 8px 0;
   z-index: 120;
 }
 
@@ -142,17 +145,19 @@ a:hover {
 
 .gs-dropdown-menu a {
   display: block;
-  padding: 9px 18px;
+  padding: 11.5px 12px 11.5px 40px;
   font-family: 'Lato', sans-serif;
-  font-size: 11pt;
-  font-weight: 400;
-  color: rgba(0, 0, 0, 0.78);
+  font-size: 12pt;
+  font-weight: 300;
+  line-height: 1.21;
+  color: #ffffff;
   text-decoration: none;
 }
 
-.gs-dropdown-menu a:hover {
-  background-color: #f2f2f2;
-  color: #1e6c93;
+.gs-dropdown-menu a:hover,
+.gs-dropdown-menu a.active {
+  background-color: transparent;
+  color: #49aad4;
 }
 
 .gs-search-btn {
@@ -415,6 +420,13 @@ a:hover {
   color: #212121;
 }
 
+.gs-task-body .gs-finalist-link {
+  margin: 10px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.38;
+}
+
 .gs-footnote-section {
   padding: 20px 0 28px;
 }
@@ -642,7 +654,19 @@ a:hover {
   margin-bottom: 0;
 }
 
-/* Executive & Advisory: unified 2-column horizontal cards aligned to Organizers edges */
+/* Executive (3-col) & Advisory (2-col): horizontal cards aligned to Organizers edges */
+.gs-committee-3col {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 29.4px;
+  padding: 0 14.7px;
+}
+
+.gs-committee-3col .gs-horiz-card {
+  grid-template-columns: 164px minmax(0, 1fr);
+  gap: 18px;
+}
+
 .gs-committee-2col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -708,6 +732,126 @@ a:hover {
 .gs-logos-row img.logo-cornerstone { height: 54px; }
 .gs-logos-row img.logo-nvidia { height: 40px; }
 
+/* --- Subpages: Team Presentations & Gallery ----------------------------- */
+
+.gs-hero-subpage {
+  min-height: 340px;
+  padding: 100px 0 60px;
+}
+
+.gs-purple-title {
+  margin: 12px 0;
+  font-family: Calibri, Arial, Helvetica, sans-serif;
+  font-size: 30pt;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #674ea7;
+  text-align: center;
+}
+
+.gs-purple-h2 {
+  margin: 8px 0 0;
+  font-family: Calibri, Arial, Helvetica, sans-serif;
+  font-size: 24pt;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #674ea7;
+}
+
+.gs-pres-intro {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  font-size: 14pt;
+  line-height: 1.5;
+  color: #212121;
+}
+
+.gs-hf-card {
+  display: block;
+  max-width: 556px;
+  border: 1px solid #e0e0e0;
+  background: #ffffff;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.15s ease;
+}
+
+.gs-hf-card:hover {
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.gs-hf-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gs-hf-card-body {
+  padding: 16px 18px 18px;
+}
+
+.gs-hf-card-title {
+  margin: 0 0 6px;
+  font-family: 'Lato', sans-serif;
+  font-size: 15pt;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #212121;
+}
+
+.gs-hf-card-desc {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  font-size: 11pt;
+  line-height: 1.45;
+  color: #595959;
+}
+
+.gs-divider-sec {
+  padding: 8px 0;
+}
+
+.gs-divider {
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  margin: 0 14.7px;
+}
+
+.gs-pres-video-wrap {
+  width: 100%;
+  max-width: 558px;
+  aspect-ratio: 558 / 379;
+  background: #0f172a;
+  overflow: hidden;
+}
+
+.gs-pres-video-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.gs-gallery-featured {
+  max-width: 558px;
+  margin: 0 auto;
+}
+
+.gs-gallery-featured img,
+.gs-gallery-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gs-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 29.4px;
+  padding: 0 14.7px;
+}
+
 /* --- Responsive Breakpoints (matching Google Sites 768px & 480px) ------- */
 
 @media only screen and (max-width: 1024px) {
@@ -717,6 +861,10 @@ a:hover {
 
   .gs-hero-title {
     font-size: 34pt;
+  }
+
+  .gs-committee-3col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -775,16 +923,27 @@ a:hover {
     flex: none;
   }
 
-  .gs-committee-2col {
+  .gs-committee-3col,
+  .gs-committee-2col,
+  .gs-gallery-grid {
     grid-template-columns: 1fr;
     padding: 0;
-    gap: 28px;
+    gap: 24px;
   }
 
+  .gs-committee-3col .gs-horiz-card,
   .gs-horiz-card {
     grid-template-columns: 1fr;
     gap: 12px;
     justify-items: center;
+  }
+
+  .gs-purple-title {
+    font-size: 22pt;
+  }
+
+  .gs-purple-h2 {
+    font-size: 19pt;
   }
 
   .gs-portrait-sq {
